@@ -1,0 +1,347 @@
+@import "tailwindcss";
+
+
+:root {
+  --font-jakarta: 'Plus_Jakarta_Sans', sans-serif;
+}
+
+/* initializing daisy */
+@plugin "daisyui" {
+  themes: mytheme --default, dark;
+}
+
+@plugin "daisyui/theme" {
+  name: "mytheme";
+  default: true;
+
+  /* set color code for theme  */
+
+  --color-primary: #0066FF;              /*main brand*/
+  --color-secondary: #06162C;            /*secondary brand*/
+  --color-accent: #08203C;                /*heigh-light text*/
+  --color-neutral: #6B7280;               /*text-gray text*/
+  --color-base-100: #FFFFFF;               /*Main background*/
+  --color-base-content: #08203C;  
+  --color-base-200: #E5E7EB;        /*vertical-line*/
+<<<<<<< HEAD
+  --color-base-300: #4B5563;        /*vertical-line*/
+  --color-base-400: #F9FAFB;        /*card-bg*/
+  --color-gray-100: #E6F0FF;        /*card-bg*/
+  --color-gray-200: #001F3F;        /*card-bg*/
+  --color-gray-300: #5C6671;        /*card-bg*/
+  --color-gray-400: #19191D;        /*card-bg*/
+       /*card-bg*/
+         /*card-bg*/
+       /*card-bg*/
+=======
+  --color-base-300: #E6F0FF;        /*vertical-line*/
+  --color-base-400: #F9FAFB;        /*card-bg*/
+>>>>>>> 1c5e57fd7f7782661d995ea719e9b810b8e2b35c
+
+        /*icon-bg*/
+}
+
+
+html {
+  scroll-behavior: smooth;
+}
+
+ body {
+    background-color: var(--color-base-100) ;
+    color: var(--color-base-content);
+    font-family: var(--font-jakarta);
+   
+  }
+
+
+/* Apply globally font  */
+@layer utilities {
+  .icon-bg{
+  background-color: #00B67A;
+}
+.badge-shadow{
+ box-shadow: 12.5px 8.75px 25px 0px rgba(0,0,0,0.08)
+}
+ 
+.category-text{
+
+  color:#6B7280 ;
+}
+
+.card-p{
+  color: #4B5563;
+}
+
+.card-bg{
+  background-color: #F9FAFB;
+  border-radius: 50px;
+}
+
+<<<<<<< HEAD
+.cardbg{
+  background-color: #F9FAFB;
+
+}
+.openBg{
+  background-color: #E6F0FF;
+
+}
+.openBgborder{
+  border: 1px solid #0066FF4D;
+}
+
+=======
+>>>>>>> 1c5e57fd7f7782661d995ea719e9b810b8e2b35c
+.ratings-text{
+  color: #4B5563;
+}
+
+.custom-pagination-left{
+  bottom: -30px !important;
+  left: 35% !important;
+  position: absolute !important;
+}
+.custom-pagination-left .my-custom-bullet {
+  width: 10px !important;
+  height: 10px !important;
+  background: #ffffff !important;
+  border-radius: 50% !important;
+  display: inline-block !important;
+  opacity: 70% !important;
+  transition: all 0.4s ease !important;
+  cursor: pointer !important;
+  margin: 0 4px !important;
+}
+
+.custom-pagination-left .my-custom-bullet-active {
+  width: 70px !important;
+  height: 10px !important;
+  background: white !important;
+  border-radius: 20px !important;
+  opacity: 1 !important;
+  transform: scale(1.1) !important;
+  box-shadow: 0 4px 12px rgba(59,130,246,0.4) !important;
+}
+
+<<<<<<< HEAD
+
+
+
+.custom-pagination-left .my-custom-bullet2 {
+  width: 10px !important;
+  height: 10px !important;
+  background:#4B5563 !important;
+  border-radius: 50% !important;
+  display: inline-block !important;
+  opacity: 70% !important;
+  transition: all 0.4s ease !important;
+  cursor: pointer !important;
+  margin: 0 4px !important;
+}
+
+.custom-pagination-left .my-custom-bullet2-active {
+  width: 70px !important;
+  height: 10px !important;
+  background: #4B5563 !important;
+  border-radius: 20px !important;
+  opacity: 1 !important;
+  transform: scale(1.1) !important;
+  box-shadow: 0 4px 12px rgba(59,130,246,0.4) !important;
+}
+
+
+=======
+>>>>>>> 1c5e57fd7f7782661d995ea719e9b810b8e2b35c
+.swiper-pagination-bullet{
+  background: rgba(255,255,255,0.5) !important;
+  opacity: 1 !important;
+  
+}
+
+.swiper-pagination-bullet-active {
+  background: #ffffff !important;
+}
+
+<<<<<<< HEAD
+
+}
+.filterbg{
+  background-color: #F9FAFB;
+
+}
+
+.filterborder{
+  border-top: 1px solid #E8ECF9;
+  border-bottom: 1px solid #E8ECF9;
+}
+.filterradius{
+  border: #E5E7EB 1px solid;
+  border-radius: 55px;
+}
+.rounded14{
+  border: #E5E7EB 1px solid;
+  border-radius: 14px;
+}
+
+.rounded15{
+  border-radius: 15px;
+}
+.roundedxl{
+  border-radius: 10px;
+}
+
+.rounded20{
+  border-radius: 20px;
+}
+.rounded30{
+  border-radius: 30px;
+}
+
+.rounded32{
+  border-radius: 32px;
+}
+.rounded34{
+  border-radius: 34px;
+}
+.rounded37{
+  border: #E5E7EB 1px solid;
+  border-radius: 37px;
+}
+.rounded16{
+  border-radius: 16px;
+}
+.rounded21{
+  border-radius: 21px;
+}
+.rounded45{
+  border-radius: 45px;
+}
+.rounded50{
+  border-radius: 50px;
+}
+.rounded55{
+  border: #E5E7EB 1px solid;
+  border-radius: 55px;
+}
+.rounded57{
+  border: #E5E7EB 1px solid;
+  border-radius: 57px;
+}
+.container-px{
+  padding-left: 50px;
+  padding-right: 50px;
+
+}
+.reviewbg{
+  background-color: #E6F0FF80;
+  
+}
+.widthmax{
+  width: 408px;
+}
+.w59{
+  width: 59px;
+}
+.height60{
+  height: 60px;
+}
+.reviewText{
+  color: #081717;
+}
+.heightleft{
+  height: 450px;
+}
+.height34{
+  height: 341px;
+}
+.text22{
+  font-size: 22px;
+}
+
+.text28{
+  font-size: 28px;
+}
+.text32{
+  font-size: 32px;
+}
+.text40{
+  font-size: 40px;
+}
+.text48{
+  font-size: 48px;
+}
+.text22{
+  font-size: 22px;
+}
+.text60{
+  font-size: 60px;
+}
+.textgray{
+  color:#7C848C;
+}
+
+.textgray4{
+  color: #19191D;
+}
+
+.textgray6{
+  color: #3E4447;
+}
+.ptext{
+  color: #403F3C;
+}
+.mb50{
+  margin-bottom: 50px;
+}
+.p13{
+  padding: 13px;
+}
+.h300{
+  height: 300px;
+}
+.border09{
+  border: 0.9px solid #E5E7EB ;
+}
+.border2{
+  border: 2px solid #E5E7EB;
+}
+.gapbetween{
+  gap: 121px;
+}
+
+.maxwidth{
+  max-width: 1016px;
+}
+
+.maxwidthp{
+  max-width: 580px;
+}
+ .icon-box {
+          width: 44px;
+          height: 44px;
+          border-radius: 9999px;
+          background: #eef2ff;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          color: #2563eb;
+        }
+
+        .input-field {
+          width: 100%;
+          padding: 12px 16px;
+          border-radius: 10px;
+          border: 1px solid #e5e7eb;
+          outline: none;
+          background: #f9fafb;
+        }
+
+        .input-field:focus {
+          border-color: #2563eb;
+          background: white;
+        }
+      
+=======
+}
+
+>>>>>>> 1c5e57fd7f7782661d995ea719e9b810b8e2b35c

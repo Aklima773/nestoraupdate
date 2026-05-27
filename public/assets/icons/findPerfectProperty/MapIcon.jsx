@@ -1,0 +1,11 @@
+import React from 'react';
+
+const MapIcon = () => {
+    return (
+       <svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36" fill="none">
+<path d="M22.5 9V31.5M22.5 9L31.5 4.5V27L22.5 31.5M22.5 9L13.5 4.5M22.5 31.5L13.5 27M13.5 27L4.5 31.5V9L13.5 4.5M13.5 27V4.5" stroke="#08203C" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/>
+</svg>
+    );
+};
+
+export default MapIcon;

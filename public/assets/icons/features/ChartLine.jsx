@@ -1,0 +1,11 @@
+import React from 'react';
+
+const ChartLine = ({width=35,height=35,fill="currentColor", className=""}) => {
+    return (
+  <svg xmlns="http://www.w3.org/2000/svg" width={width} height={height} viewBox="0 0 35 35" fill="none" className={className}>
+<path d="M4.375 21.8753V24.5C4.375 26.1334 4.375 26.9496 4.6929 27.5735C4.97253 28.1223 5.4184 28.5694 5.9672 28.849C6.5905 29.1666 7.40687 29.1666 9.03716 29.1666H30.6253M4.375 21.8753V7.29163M4.375 21.8753L9.99454 17.1923L9.99919 17.1886C11.0158 16.3415 11.525 15.9171 12.0773 15.7447C12.7296 15.5411 13.4323 15.5733 14.0635 15.8351C14.5986 16.0571 15.0679 16.5263 16.0063 17.4648L16.0157 17.4742C16.9687 18.4272 17.4465 18.905 17.9902 19.1265C18.6336 19.3886 19.3499 19.4112 20.0094 19.1925C20.5684 19.007 21.079 18.561 22.1 17.6676L30.625 10.2083" stroke={fill} strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/>
+</svg>
+    );
+};
+
+export default ChartLine;
